@@ -1,0 +1,46 @@
+DEMO SCRIPT - Quick C# Syntax Error Checker
+============================================
+
+This demo shows how the syntax checker identifies and explains common errors.
+
+Demo Code 1: Basic Syntax Errors
+
+Input Code:
+using System;
+class Program
+{
+static void Main(string[] args)
+{
+int 1number = 5
+Console.WriteLine("Hello World
+if (x == 5
+{
+Console.WriteLine("Five")
+}
+}
+End 
+
+Expected Output:
+❌ Found 4 potential issue(s):
+
+## Issue 1: Line 7: InvalidVariableName: '1number'
+❌ Invalid variable name. Variable names cannot start with numbers...
+💡 Fix: Start with a letter and use only letters, numbers, and underscores.
+📖 Example: 'int 1number' should be 'int number1' or 'int _number'
+
+## Issue 2: Line 7: MissingSemicolon
+❌ Missing semicolon (;) at the end of the statement.
+💡 Fix: Add a semicolon at the end of the line.
+📖 Example: 'int x = 5' should be 'int x = 5;'
+
+## Issue 3: UnclosedString
+❌ Unclosed string literal. String must start and end with double quotes.
+💡 Fix: Add closing double quotes to complete the string.
+📖 Example: 'string name = "John' should be 'string name = "John"'
+
+## Issue 4: UnclosedParenthesis
+❌ Unclosed parenthesis (. Every opening parenthesis must have a closing parenthesis.
+💡 Fix: Add a closing parenthesis ) to match the opening one.
+📖 Example: 'if (x == 5' should be 'if (x == 5)'
+
+## Important to end the app is to type "End/end" after writing the syntax;
